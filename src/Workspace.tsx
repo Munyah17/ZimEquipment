@@ -2,6 +2,7 @@ import {useEffect,useState} from 'react';
 import {Link} from 'react-router-dom';
 import {ArrowUpRight,FileText,FolderOpen,Upload,Factory,Download,RefreshCw} from 'lucide-react';
 import {supabase} from './lib/supabase';
+import ServiceDesk from './ServiceDesk';
 const stages=['planning','technical_assessment','quotation','procurement','in_transit','customs_clearance','delivery','factory_preparation','installation','commissioning','operator_training','operational'];
 export default function Workspace(){
  const[projects,setProjects]=useState<any[]>([]),[docs,setDocs]=useState<Record<string,any[]>>({}),[loading,setLoading]=useState(true),[userId,setUserId]=useState(''),[files,setFiles]=useState<Record<string,File|null>>({}),[busy,setBusy]=useState(''),[message,setMessage]=useState('');
