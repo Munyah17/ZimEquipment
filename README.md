@@ -1,29 +1,23 @@
 # ZimEquip
 
-**Don’t just buy a machine. Build a manufacturing business.**
+Industrialisation marketplace for Zimbabwe. **Don’t just buy a machine. Build a manufacturing business.**
 
-ZimEquip is an industrialisation marketplace for Zimbabwe, operated by Cuttinglyne Freight & Logistics. It connects manufacturing opportunities, machinery procurement, factory planning, engineering services and after-sales support.
+## Stack
+Vite, React, TypeScript, Tailwind CSS, Supabase Auth/PostgreSQL/Storage/RLS, Vercel.
 
-## Technology
-
-- Vite + React + TypeScript
-- Tailwind CSS
-- Supabase (Auth, PostgreSQL, Storage, RLS)
-- Vercel deployment
-
-## Local development
-
+## Run
 ```bash
 npm install
+cp .env.example .env.local
 npm run dev
 ```
+Configure VITE_SUPABASE_URL and VITE_SUPABASE_ANON_KEY. Never expose a service-role key in frontend code.
 
-Copy `.env.example` to `.env.local` and configure the Supabase project URL and publishable/anon key. The public application remains usable in catalogue-preview mode without credentials; authentication and persisted workflows require Supabase configuration.
+## Supabase
+Apply supabase/migrations/202612150001_initial_zimequip.sql to the existing Supabase project. Review staff role assignment and RLS against the final operating model before production.
 
-## Data integrity
-
-No fictitious inventory, prices, customer enquiries, quotations or orders are seeded. Empty states are intentional until authorised commercial data is entered.
+## Integrity
+No fictitious products, commercial prices, supplier claims, enquiries, quotations or orders are seeded. Catalogues show empty states until verified records are published.
 
 ## Deployment
-
-Import this repository into Vercel. Set `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY` in the project environment. Apply SQL migrations in `supabase/migrations` to the connected Supabase project.
+Import into Vercel, configure the two Supabase environment variables and deploy. vercel.json provides SPA route rewrites.
