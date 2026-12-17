@@ -169,9 +169,10 @@ html.dark .mobile-nav{background:#0f1a15;box-shadow:0 15px 25px #00000090}
 html.dark .mobile-nav a{border-color:#243830;color:#c9d9ce}
 html.dark .section.tinted{background:#0b130f}
 html.dark .section-head p{color:#94a89a}
-html.dark .industry-card{background:#15211b;border-color:#243830}
+html.dark .industry-card{background:#15211b;border-color:#243830;color:#e8f1ea}
+html.dark .industry-card h3,html.dark .catalogue-body h3,html.dark .section h2,html.dark .cat-head h2{color:#e8f1ea}
 html.dark .industry-card>p{color:#94a89a}
-html.dark .catalogue-card{background:#15211b;border-color:#243830}
+html.dark .catalogue-card{background:#15211b;border-color:#243830;color:#e8f1ea}
 html.dark .catalogue-img{background:#1a2820}
 html.dark .catalogue-body>p{color:#94a89a}
 html.dark .catalogue-body>span{color:#4cc24c}
@@ -298,3 +299,224 @@ html.dark .role-guide{border-color:#243830}
 html.dark .role-guide small{color:#8fa599}
 html.dark .preview-bar{background:#3a2f12;border-color:#5a4a1e;color:#e7bd4e}
 html.dark .preview-bar select{background:#1b261c;border-color:#4a3d18;color:#e7bd4e}
+
+/* === Mobile Responsiveness, Anti-Overflow, Space Optimisation & Contrast Hardening === */
+html,body{max-width:100%;overflow-x:clip;overscroll-behavior-x:none}
+#root{max-width:100%;overflow-x:clip}
+img,svg,video,canvas{max-width:100%}
+
+/* Prevent any dashboard card, form, or grid child from causing horizontal play/drag */
+.dash-shell,.dash-main,.admin-columns,.admin-columns>section,.quotes-layout,.quote-create,.quote-list,.order-desk,.order-card,.maintenance-desk,.maintenance-plan,.service-desk,.engineering-desk,.project-card,.inbox,.package-admin{max-width:100%;min-width:0}
+.dash-main *{box-sizing:border-box}
+.admin-row,.order-card>header,.maintenance-plan>header,.project-card-head,.service-desk-head,.quote-list-head,.quote-row,.quote-detail>div,.engineering-file,.maintenance-task,.role-guide>div{min-width:0;max-width:100%}
+.admin-row b,.admin-row small,.ticket-main b,.ticket-main p,.order-event p,.order-event b,.enquiry-card b,.enquiry-card p,.enquiry-card small,.engineering-file span,.maintenance-task b,.project-card-head h3,.project-card-head p,.quote-row b,.quote-row small,.role-guide small{overflow-wrap:anywhere;word-break:break-word}
+input[type=file]{max-width:100%;min-width:0}
+select,input,textarea{max-width:100%;min-width:0}
+
+/* Light-mode explicit surface & text contrast safeguards (never white-on-white) */
+.admin-columns>section,.order-desk,.order-card,.maintenance-desk,.maintenance-plan,.engineering-desk,.service-desk,.quote-create,.quote-list,.inbox,.project-card{background:#fff;color:#17231d}
+.service-desk-head>button,.quote-list-head button{color:#173d30;background:#fff;border-color:#d8e4da}
+.service-desk-head>button:hover,.quote-list-head button:hover{background:#edf5ee;color:#176c1a}
+.btn.outline{background:rgba(15,43,32,.35);color:#fff;border-color:rgba(255,255,255,.65)}
+.btn.outline:hover{background:rgba(255,255,255,.15)}
+
+/* Dark-mode complete portal contrast coverage (eliminates ALL white-on-white & dark-on-dark) */
+html.dark .admin-columns>section,
+html.dark .order-desk,
+html.dark .order-card,
+html.dark .maintenance-desk,
+html.dark .maintenance-plan,
+html.dark .engineering-desk,
+html.dark .service-desk,
+html.dark .quote-create,
+html.dark .quote-list,
+html.dark .inbox,
+html.dark .project-card{background:#15211b;border-color:#243830;color:#e8f1ea}
+
+html.dark .order-create,
+html.dark .maintenance-task,
+html.dark .engineering-file,
+html.dark .ticket-form,
+html.dark .ticket-empty,
+html.dark .quote-line-editor,
+html.dark .quote-total,
+html.dark .quote-detail,
+html.dark .deliverable-upload,
+html.dark .project-facts{background:#101a15;border-color:#243830;color:#e8f1ea}
+
+html.dark .service-desk-head>div>span{background:#1b3226;color:#7ed37e}
+html.dark .service-desk-head>button,
+html.dark .quote-list-head button,
+html.dark .quote-lines-head button,
+html.dark .quote-line-title button,
+html.dark .quote-actions button,
+html.dark .engineering-file button,
+html.dark .engineering-desk .assign-button,
+html.dark .maintenance-task button,
+html.dark .add-maintenance-task button,
+html.dark .log-service button,
+html.dark .light-btn{background:#1b3226;border-color:#2a4034;color:#8fd89a}
+
+html.dark .service-desk-head>button:hover,
+html.dark .quote-list-head button:hover,
+html.dark .quote-actions button:hover,
+html.dark .light-btn:hover{background:#228b22;border-color:#228b22;color:#fff}
+
+html.dark .quote-row select,
+html.dark .enquiry-card select,
+html.dark .ticket-controls select,
+html.dark .order-controls select,
+html.dark .order-controls input,
+html.dark .add-maintenance-task input,
+html.dark .log-service textarea{background:#101a15;color:#e8f1ea;border-color:#2a4034}
+
+html.dark .quote-total strong,
+html.dark .quote-row>strong,
+html.dark .order-card>header h3,
+html.dark .maintenance-plan>header h3,
+html.dark .dash-top h1,
+html.dark .service-desk-head h2,
+html.dark .admin-columns h2,
+html.dark .project-card-head h3,
+html.dark .service-history h3{color:#e8f1ea}
+
+html.dark .order-event p,
+html.dark .ticket-main p,
+html.dark .enquiry-card p,
+html.dark .maintenance-notes,
+html.dark .maintenance-plan>header p,
+html.dark .service-desk-head p,
+html.dark .quote-title p,
+html.dark .quote-total span,
+html.dark .package-check{color:#a9bcae}
+
+html.dark .order-card>header small,
+html.dark .order-card>header p,
+html.dark .order-event small,
+html.dark .maintenance-plan>header small,
+html.dark .maintenance-task small,
+html.dark .service-history small,
+html.dark .engineering-file small,
+html.dark .deliverable-upload small{color:#8fa599}
+
+html.dark .ticket-status{background:#1b3226;color:#8fd89a}
+html.dark .ticket-status.in_progress{background:#3a2f12;color:#f3cb68}
+html.dark .ticket-status.resolved,html.dark .ticket-status.closed{background:#223029;color:#a9bcae}
+html.dark .order-event:not(:last-child):after,
+html.dark .log-service,
+html.dark .service-history article,
+html.dark .package-check{border-color:#243830;background-color:transparent}
+html.dark .order-event:not(:last-child):after{background:#2a4034}
+html.dark .dash-mobile-bar{background:#0f2b20;border-bottom-color:#1d4634}
+
+/* Compact mobile top bar for Staff Portal (replaces hidden sidebar actions <=900px) */
+.dash-mobile-bar{display:none}
+@media(max-width:900px){
+  .dash-shell{grid-template-columns:1fr;min-height:100dvh;overflow-x:clip}
+  .dash-side{display:none}
+  .dash-main{padding:0 0 88px;width:100%;max-width:100%;overflow-x:clip}
+  .dash-mobile-bar{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:10px 14px;background:#0f2b20;color:#fff;position:sticky;top:0;z-index:25;border-bottom:1px solid #1d4634}
+  .dash-mobile-id{display:flex;align-items:center;gap:8px;min-width:0;flex:1}
+  .dash-mobile-id .brand{font-size:15px;gap:7px;color:#fff;flex-shrink:0}
+  .dash-mobile-id .brand-icon{width:30px;height:30px;border-radius:8px;background:#1d4634;color:#8fd89a}
+  .dash-mobile-id .role-badge{margin:0;padding:4px 8px;font-size:8.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:130px}
+  .dash-mobile-actions{display:flex;align-items:center;gap:6px;flex-shrink:0}
+  .mobile-act{display:inline-flex;align-items:center;gap:4px;background:#1d4634;color:#e8f1ea;border:1px solid #2a5943;padding:6px 9px;border-radius:8px;font-size:10px;font-weight:700;white-space:nowrap}
+  .mobile-act:hover{background:#228b22;border-color:#228b22;color:#fff}
+
+  /* Single-row swipeable pill tab bar — saves vertical space & removes multi-row clutter */
+  .admin-tabs.mobile-tabs{display:flex;flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;gap:6px;padding:10px 14px;margin:0;border-bottom:1px solid #e4ebe5;background:#fff;position:sticky;top:51px;z-index:20}
+  .admin-tabs.mobile-tabs::-webkit-scrollbar{display:none}
+  .admin-tabs.mobile-tabs button{flex:0 0 auto;white-space:nowrap;border-radius:999px;padding:7px 12px;font-size:11px;min-height:34px}
+  html.dark .admin-tabs.mobile-tabs{background:#0f1a15;border-bottom-color:#243830}
+
+  .dash-main>.preview-bar,
+  .dash-main>.dash-top,
+  .dash-main>.admin-metrics,
+  .dash-main>.admin-columns,
+  .dash-main>.inbox,
+  .dash-main>.quotes-layout,
+  .dash-main>.package-admin,
+  .dash-main>.service-desk,
+  .dash-main>.engineering-desk,
+  .dash-main>.maintenance-desk,
+  .dash-main>.order-desk,
+  .dash-main>.notice{margin-left:14px;margin-right:14px}
+
+  .dash-top{margin-top:14px;margin-bottom:14px}
+  .dash-top h1{font-size:22px;letter-spacing:-.8px;margin:4px 0 6px}
+  .dash-top p{font-size:11.5px;margin:0}
+  .preview-bar{margin-top:12px;margin-bottom:0;font-size:11px;padding:10px 12px}
+}
+
+/* Mobile portal space optimisation & zero-overlap layouts (<=760px) */
+@media(max-width:760px){
+  body{padding-bottom:76px}
+  .container{width:calc(100% - 28px)}
+  .content{padding-top:18px;padding-bottom:84px}
+  .page-hero{padding:28px 0}
+  .page-hero h1{font-size:26px;letter-spacing:-1px}
+  .page-hero p{font-size:12px}
+
+  /* Customer My Factory header & buttons */
+  .workspace-head{flex-wrap:wrap;gap:10px;align-items:center}
+  .workspace-head h2{font-size:19px;margin:0}
+  .ws-btns{width:100%;display:grid;grid-template-columns:1fr auto;gap:8px}
+  .ws-btns .btn{width:100%;padding:10px 12px;font-size:11px}
+
+  /* Admin metrics & two-column forms */
+  .admin-metrics{grid-template-columns:1fr 1fr;gap:8px}
+  .admin-metrics article{padding:12px;gap:4px}
+  .admin-metrics article b{font-size:21px}
+  .admin-columns{grid-template-columns:1fr;gap:12px;margin-top:14px}
+  .admin-columns>section{padding:14px}
+  .two{grid-template-columns:1fr!important;gap:8px!important}
+
+  /* Admin rows (equipment, opportunities, hero slides, users/roles) */
+  .admin-row{flex-direction:column;align-items:stretch;gap:8px;padding:11px 0}
+  .admin-row>button{align-self:flex-start}
+  .row-btns{flex-wrap:wrap;gap:6px}
+  .role-chips{justify-content:flex-start}
+  .role-guide>div{flex-direction:column;gap:2px}
+
+  /* Project cards, Order cards, Maintenance plans, Engineering & Support desks */
+  .project-card{margin:10px 0 16px}
+  .project-card-head{flex-wrap:wrap;gap:8px;padding:13px}
+  .project-facts{grid-template-columns:1fr 1fr;gap:8px;padding:12px}
+  .project-progress{padding:12px}
+  .stage-track{gap:3px}
+
+  .service-desk,.engineering-desk,.maintenance-desk,.order-desk{padding:13px;margin-top:14px;margin-bottom:14px}
+  .service-desk-head{flex-wrap:wrap;gap:10px;margin-bottom:12px}
+  .service-desk-head>div{min-width:0;flex:1}
+  .service-desk-head>div>span{width:34px;height:34px;flex-shrink:0}
+  .service-desk-head h2{font-size:15px}
+  .service-desk-head p{font-size:11px}
+
+  .order-card,.maintenance-plan{padding:12px}
+  .order-card>header,.maintenance-plan>header{flex-wrap:wrap;gap:8px}
+  .order-card>header h3{font-size:17px}
+  .order-create{padding:12px;gap:10px}
+  .order-create .btn,.ticket-form .btn{width:100%;justify-self:stretch}
+
+  .quotes-layout{grid-template-columns:1fr;gap:12px}
+  .quote-create,.quote-list{padding:13px}
+  .quote-list-head{flex-wrap:wrap;gap:8px}
+  .quote-actions{flex-wrap:wrap}
+  .quote-detail>div{flex-wrap:wrap;gap:4px}
+
+  .engineering-file{flex-wrap:wrap;gap:8px}
+  .engineering-file button{width:100%;justify-content:center}
+  .deliverable-upload{grid-template-columns:1fr;gap:8px}
+  .deliverable-upload .btn{width:100%}
+
+  .ticket-form{padding:12px}
+  .ticket-controls{grid-template-columns:1fr;gap:8px}
+  .document-library article{flex-wrap:wrap;gap:10px}
+  .document-library button{width:100%;justify-content:center}
+
+  /* Readable tap targets on forms */
+  .field input,.field select,.field textarea,.order-controls input,.order-controls select,.ticket-controls select,.enquiry-card select,.quote-row select,.add-maintenance-task input{min-height:40px;font-size:13px}
+  .btn{min-height:40px}
+}
+
