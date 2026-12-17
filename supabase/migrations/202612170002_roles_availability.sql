@@ -1,12 +1,4 @@
--- New staff roles: operations, logistics, transport & delivery, read-only director (investor portal)
-alter type public.app_role add value if not exists 'operations_manager';
-alter type public.app_role add value if not exists 'logistics_manager';
-alter type public.app_role add value if not exists 'logistics_personnel';
-alter type public.app_role add value if not exists 'transport_manager';
-alter type public.app_role add value if not exists 'transport_personnel';
-alter type public.app_role add value if not exists 'director';
-
--- Write access: all staff except director (investor portal is view-only)
+-- Requires 202612170001 applied first (enum values must commit before use)
 create or replace function public.has_manage_role() returns boolean language sql stable security definer set search_path=public as $$select exists(select 1 from public.user_roles where user_id=auth.uid() and role in('super_admin','admin','sales_engineer','engineering_manager','technical_engineer','operations_manager','logistics_manager','logistics_personnel','transport_manager','transport_personnel'))$$;
 
 -- Staff read/portal access now includes every operational role + director
