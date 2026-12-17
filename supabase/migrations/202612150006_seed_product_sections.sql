@@ -1,0 +1,23 @@
+insert into public.categories(name,slug,description,sort_order) values
+('Agricultural equipment','agri','Tractors, implements and farm production equipment.',1),
+('Power and generators','power','Generators, inverters and backup power systems.',2),
+('Food processing','food','Food production, mixing and packing machinery.',3),
+('Auto and panel beating','auto','Panel beating, spray booth and auto repair equipment.',4),
+('Metalwork and fabrication','metal','Welding, fabrication and metal product machinery.',5),
+('Irrigation and pumps','water','Borehole pumps, irrigation and water supply equipment.',6),
+('Woodworking','wood','Sawmills, planers and timber processing equipment.',7),
+('Workshop tools','tools','Workshop machines, tools and benches.',8),
+('Mining and quarrying','mining','Crushers, compressors and quarry equipment.',9),
+('Textiles and garment','textile','Sewing, cutting and garment production equipment.',10),
+('Packaging','pack','Packaging, sealing and labelling machinery.',11),
+('Poultry','poultry','Incubators, brooders and poultry production equipment.',12),
+('Construction','construction','Block making, mixers and site equipment.',13),
+('Medical equipment','medical','Clinic, hospital and laboratory equipment.',14),
+('Cold chain','cold','Cold rooms, refrigeration and cold-chain units.',15),
+('Plastics and recycling','plastic','Plastic conversion, extrusion and recycling lines.',16),
+('Printing and signage','print','Printing presses, signage and finishing equipment.',17),
+('Milling and oil pressing','milling','Maize, grain and oilseed milling and pressing.',18),
+('Chemicals and soap','chemicals','Soap, detergent and chemical production equipment.',19),
+('Solar and batteries','solar','Solar panels, batteries and off-grid systems.',20),
+('Energy and biomass','energy','Biomass and alternative energy equipment.',21)
+on conflict(slug) do nothing;
