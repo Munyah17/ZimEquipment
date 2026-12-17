@@ -538,3 +538,19 @@ html.dark .card-avail.ready{color:#7ed37e}
 html.dark .card-avail.order{color:#e7bd4e}
 html.dark .detail-avail.ready{background:#1b3226;color:#7ed37e}
 html.dark .detail-avail.order{background:#3a2f12;color:#e7bd4e}
+
+/* Hero split layout: slider + stacked promo cards */
+.hero-wrap{width:min(1400px,calc(100% - 40px));margin:18px auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(300px,.5fr);gap:18px}
+.hero-wrap>.hero{border-radius:18px;min-height:530px}
+.hero-wrap .hero-stamp{display:none}
+.hero-cards{display:grid;grid-template-rows:1fr 1fr;gap:18px}
+.hero-card{position:relative;border-radius:18px;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-start;padding:20px 22px;color:#fff;transition:transform .2s,box-shadow .2s}
+.hero-card:hover{transform:translateY(-2px);box-shadow:0 14px 34px #173d3035}
+.hero-card small{font-size:9px;letter-spacing:1.6px;font-weight:800;color:#d5ecda}
+.hero-card h3{font-size:21px;letter-spacing:-1px;line-height:1.15;margin:7px 0 6px;font-weight:800}
+.hero-card h3 em{font-style:normal;color:#a9d0ae}
+.hero-card p{font-size:10px;line-height:1.6;color:#cfddd4;margin:0 0 13px;max-width:230px}
+.hc-btn{display:inline-flex;align-items:center;background:#e7bd4e;color:#213328;border-radius:999px;padding:9px 15px;font-size:10px;font-weight:800}
+.hero-card.pkg{background:linear-gradient(180deg,rgba(23,61,48,.18),rgba(12,39,29,.92)),url('https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=900&q=75') center/cover}
+.hero-card.eng{background:linear-gradient(180deg,rgba(23,61,48,.25),rgba(18,47,37,.94)),url('https://images.unsplash.com/photo-1567789884554-0b844b597180?auto=format&fit=crop&w=900&q=75') center/cover}
+@media(max-width:760px){.hero-wrap{grid-template-columns:1fr;margin:14px auto;gap:14px}.hero-wrap>.hero{min-height:590px;border-radius:16px}.hero-cards{grid-template-rows:none;grid-template-columns:1fr 1fr;gap:14px}.hero-card{min-height:170px;padding:14px 15px;border-radius:16px}.hero-card h3{font-size:14px;margin:5px 0 4px}.hero-card p{display:none}.hc-btn{padding:7px 12px;font-size:9px}}
