@@ -60,7 +60,7 @@
 
 /* Product card row carousel */
 .card-row-wrap{display:flex;align-items:center;gap:12px}
-.card-row{flex:1;min-width:0;display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 54px)/3);gap:27px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch;padding:2px}
+.card-row{flex:1;min-width:0;display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 81px)/4);gap:27px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch;padding:2px}
 .card-row::-webkit-scrollbar{display:none}
 .card-row>*{scroll-snap-align:start}
 .row-arrow{width:38px;height:38px;border-radius:50%;border:1px solid #dce7dd;background:#fff;color:#276c32;display:grid;place-items:center;flex-shrink:0;box-shadow:0 4px 14px #173d3012}
@@ -715,3 +715,12 @@ html.dark .price-inputs input{background:#152b21;border-color:#24382e;color:#cfe
 @media(max-width:560px){.request-types{grid-template-columns:1fr}}
 html.dark .request-card{background:#16291f;border-color:#24382e}
 html.dark .request-item{background:#1b3226;color:#a9bfb2}
+
+/* equal-height cards, pinned buttons */
+.card-row>*{height:100%}
+.biz-card{height:100%}
+.biz-card .card-info{margin-top:auto}
+.biz-card p{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.catalogue-card{display:flex;flex-direction:column}
+.catalogue-body{flex:1;display:flex;flex-direction:column}
+.catalogue-body .card-info{margin-top:auto}
