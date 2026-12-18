@@ -650,3 +650,52 @@ html.dark .filter-opt{color:#b9c7bf}
 html.dark .filter-opt:hover{background:#1b3226}
 html.dark .filter-opt.active{background:#1b3226;color:#7ed37e}
 html.dark .shop-meta b{color:#e6efe9}
+.design-doc{max-width:960px}
+.design-actions{display:flex;justify-content:space-between;margin-bottom:26px}
+.design-cover{border:1px solid #e8eee9;border-radius:14px;padding:30px;background:linear-gradient(135deg,#173d30,#1f5140);color:#fff;margin-bottom:26px}
+.design-cover .eyebrow{color:#9bc99f}
+.design-cover h1{font-size:clamp(26px,3.4vw,40px);letter-spacing:-1.4px;margin:0;line-height:1.15}
+.design-cover h1 em{font-style:normal;color:#a9d0ae}
+.design-cover>p{font-size:11px;color:#c4d4c9;margin:12px 0 0}
+.design-facts{display:flex;gap:26px;flex-wrap:wrap;margin-top:22px;border-top:1px solid #ffffff25;padding-top:16px}
+.design-facts span{display:flex;flex-direction:column;gap:4px}
+.design-facts small{font-size:9px;text-transform:uppercase;letter-spacing:1px;color:#9fb8aa}
+.design-facts b{font-size:14px;color:#fff}
+.design-sec{border:1px solid #e8eee9;border-radius:14px;padding:22px;margin-bottom:18px}
+.design-sec-head{display:flex;align-items:center;gap:14px;margin-bottom:16px}
+.design-sec-head>small{font-size:10px;font-weight:800;color:#228b22;letter-spacing:1.5px}
+.design-sec-head h2{font-size:17px;margin:0;display:flex;align-items:center;gap:9px;letter-spacing:-.4px}
+.design-sec-head h2 svg{width:17px;color:#228b22}
+.design-table>div{display:flex;justify-content:space-between;gap:15px;padding:9px 0;border-bottom:1px solid #edf0ed;font-size:11px}
+.design-table>div:last-child{border-bottom:0}
+.design-table i{color:#8b9a90;font-style:normal}
+.design-note{font-size:10.5px;color:#69776e;line-height:1.8;margin:12px 0 0;display:block}
+.design-note svg{width:12px;vertical-align:-2px;color:#228b22}
+.floorplan{border:1px solid #e8eee9;border-radius:12px;background:#fbfcfb;overflow:hidden}
+.plan-svg{width:100%;height:auto;display:block}
+.plan-legend{display:flex;flex-wrap:wrap;gap:14px;margin-top:12px;font-size:9.5px;color:#5c6b62;font-weight:700}
+.plan-legend span{display:flex;align-items:center;gap:6px}
+.lg{width:14px;height:10px;border-radius:2px;display:inline-block}
+.lg.green{background:#e7f0e8;border:1.5px solid #228b22}
+.lg.amber{background:#fff;border:1.5px solid #d4a017}
+.lg.blue{background:#fff;border:1.5px solid #4668a0}
+.lg.dash{border-top:2px dashed #cbd9ce;height:0}
+.lg.zone1{background:#eef4ee;border:1px solid #d5e2d6}
+.lg.zone2{background:#edf2f6;border:1px solid #d5dee6}
+.design-specs{grid-template-columns:1fr 1fr 1fr}
+.station-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.station{border:1px solid #edf0ed;border-radius:10px;padding:13px}
+.station b{font-size:11px;display:flex;align-items:center;gap:7px}
+.station b svg{color:#228b22}
+.station p{font-size:10px;color:#77847b;line-height:1.7;margin:7px 0 0}
+.impl-steps{display:grid;gap:0}
+.impl-step{display:flex;gap:14px;padding:12px 0;border-bottom:1px solid #edf0ed}
+.impl-step:last-child{border-bottom:0}
+.impl-step>span{font-size:10px;font-weight:800;color:#228b22;padding-top:2px}
+.impl-step b{font-size:12px}
+.impl-step p{font-size:10px;color:#77847b;line-height:1.7;margin:4px 0 0}
+.plant-design-link{display:inline-flex;align-items:center;gap:7px;margin:10px 0 4px;font-size:10px;font-weight:800;color:#228b22}
+.plant-design-link:hover{text-decoration:underline}
+.design-disclaimer{font-size:9.5px;color:#89948d;line-height:1.8;text-align:center;margin:18px auto 0;max-width:640px}
+@media(max-width:760px){.design-cover{padding:20px}.design-facts{gap:16px}.design-sec{padding:15px}.design-specs,.station-grid{grid-template-columns:1fr}.design-actions{margin-bottom:16px}}
+@media print{.header,.topline,.footer,.bottom-nav,.menu,.mobile-nav,.design-actions,.page-hero,.notice{display:none!important}body{background:#fff}.content{padding:0}.design-doc{max-width:100%;width:100%}.design-sec,.design-cover{break-inside:avoid;border-radius:0}.design-cover{background:#173d30!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
