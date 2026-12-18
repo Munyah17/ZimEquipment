@@ -20,8 +20,8 @@ function FloorPlan({project,items}:{project:any;items:any[]}){
  const rows=Math.ceil(units.length/3)||1;
  const inX=W*0.24,outX=W*0.78;
  return <svg className="plan-svg" viewBox={`0 0 ${W+1.6} ${H+1.2}`} role="img" aria-label="Indicative factory floor plan">
-  <rect x={.8} y={.6} width={W} height={H} fill="#fdfefd" stroke="#173d30" strokeWidth={.08}/>
-  <rect x={1.15} y={.95} width={W-.7} height={H-.7} fill="none" stroke="#9bc99f" strokeWidth={.04} strokeDasharray=".25 .18"/>
+  <rect x={.8} y={.6} width={W} height={H} fill="#fdfefd" stroke="#0b211a" strokeWidth={.08}/>
+  <rect x={1.15} y={.95} width={W-.7} height={H-.7} fill="none" stroke="#74a67c" strokeWidth={.04} strokeDasharray=".25 .18"/>
   <rect x={.8} y={.6} width={inX-.8} height={H} fill="#eef4ee" opacity={.75}/>
   <rect x={outX} y={.6} width={W+.8-outX} height={H} fill="#edf2f6" opacity={.8}/>
   <text x={(inX+.8)/2} y={H/2+.6} fontSize={.42} fontWeight={700} fill="#3d5a49" textAnchor="middle" transform={`rotate(-90 ${(inX+.8)/2} ${H/2+.6})`}>RAW MATERIALS IN</text>
@@ -29,7 +29,7 @@ function FloorPlan({project,items}:{project:any;items:any[]}){
   <text x={(inX+outX)/2} y={1.35} fontSize={.4} fontWeight={800} letterSpacing={.12} fill="#5f7a6b" textAnchor="middle">PRODUCTION</text>
   {units.map((un,i)=>{const cols=Math.min(3,units.length),row=Math.floor(i/3),col=i%3,n=Math.min(cols,units.length-row*3);const cw=(outX-inX)/n;const cx=inX+cw*col+cw/2;const rowH=(H-2.6)/rows;const cy=1.9+rowH*row+rowH/2;const mw=Math.min(un.w,cw*.82),mh=Math.min(un.h,rowH*.8);
    return <g key={i}>
-    <rect x={cx-mw/2} y={cy-mh/2} width={mw} height={mh} rx={.12} fill="#e7f0e8" stroke="#228b22" strokeWidth={.06}/>
+    <rect x={cx-mw/2} y={cy-mh/2} width={mw} height={mh} rx={.12} fill="#e7f0e8" stroke="#0b8218" strokeWidth={.06}/>
     <text x={cx} y={cy-.05} fontSize={.3} fontWeight={700} fill="#1c4a2a" textAnchor="middle">{un.name.length>26?un.name.slice(0,25)+'…':un.name}{un.idx>0?' #'+(un.idx+1):''}</text>
     <text x={cx} y={cy+.38} fontSize={.26} fill="#6c8973" textAnchor="middle">{un.w.toFixed(1)} × {un.h.toFixed(1)} m</text>
     <rect x={cx-.5} y={cy+mh/2+.35} width={1} height={.6} rx={.1} fill="#fff" stroke="#d4a017" strokeWidth={.06}/>
